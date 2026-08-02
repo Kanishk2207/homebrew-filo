@@ -1,28 +1,28 @@
 class FiloRs < Formula
   desc "Your Downloads folder cleans itself — safely, predictably, and reversibly"
   homepage "https://github.com/Kanishk2207/filo"
-  version "0.4.1"
+  version "0.4.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/Kanishk2207/filo/releases/download/v#{version}/filo-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "b295e9232d483538f448a8a5299ca914ba1bfac37649c51a5eff37a3a09cbd35"
+      sha256 "64e630dfd364c83732df8363ed040c6b0c41fc2419f163ce4f45bc43854a355d"
     end
     on_intel do
       url "https://github.com/Kanishk2207/filo/releases/download/v#{version}/filo-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "bd77759ecc463bc2dc2068233e432bb1392254682c2d1171cc087ea4fcdefde1"
+      sha256 "7268ddfb37f108bda7c26576d39a676cca51f77d1e404e3300d02ed5d2d61688"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Kanishk2207/filo/releases/download/v#{version}/filo-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e9dcb104deb36835b614f23335fd1c0b69ed32e655ed1590da4f1fad9034460f"
+      sha256 "b1db11198ad19c3584f0bbc6bf661ed373dea006f04173310fee7addeeb0ba03"
     end
     on_intel do
       url "https://github.com/Kanishk2207/filo/releases/download/v#{version}/filo-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e2085733d924f55fa8ce592c370761407e46d3040e0307956d57dfa547a9f74f"
+      sha256 "9ef960ce626ab05e108a39a771803e5116dca2f65e0a1a10bb1efbab5badafe9"
     end
   end
 
